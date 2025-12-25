@@ -1,0 +1,14 @@
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            24.01973,
+            49.837517
+        ]
+    },
+    "properties": {
+        "temperature": -7.2,
+        "city": "Lviv"
+    }
+}
